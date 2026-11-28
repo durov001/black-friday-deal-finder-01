@@ -63,6 +63,15 @@ const DRAW = {
     '<rect x="8" y="14" width="48" height="36" rx="4"/>' +
     '<polygon points="26,24 26,40 40,32" fill="' + GOLD + '" stroke="none"/>' +
     '<line x1="14" y1="56" x2="50" y2="56" stroke="' + DIM + '"/>',
+  Storage:
+    '<rect x="10" y="16" width="44" height="32" rx="4"/>' +
+    '<rect x="16" y="22" width="20" height="12" rx="1" stroke="' + DIM + '"/>' +
+    '<circle cx="46" cy="28" r="2" stroke="' + DIM + '"/>',
+  Desktop:
+    '<rect x="8" y="10" width="48" height="32" rx="3"/>' +
+    '<line x1="32" y1="42" x2="32" y2="50"/>' +
+    '<line x1="22" y1="50" x2="42" y2="50"/>' +
+    '<line x1="16" y1="20" x2="24" y2="20" stroke="' + DIM + '"/>',
 };
 
 export function categoryIcon(cat) {

@@ -1,9 +1,10 @@
 // compare.js — the same product across stores, for BLACK FRIDAY CHECK.
 // Each deal row is one store's price for one product. Some products were
 // also checked at other stores; those sightings live on the deal's `also`
-// list (store, price, note) and are shown beside the linked store, with
-// their evidence — never as a link, because no product page was found for
-// them, and a link that does not open the product would be worse than none.
+// list (store, price, note, and a link when a verified product page was
+// found) and are shown beside the linked store, with their evidence.
+// A sighting without a link is plain text — a link that does not open
+// the product would be worse than none.
 // buildComparison returns every row a shopper can act on or learn from:
 // the linked store first, then the checked-elsewhere sightings.
 
@@ -31,7 +32,7 @@ export function buildComparison(deal) {
       per: deal.per,
       pct: Math.round((1 - a.price / deal.usual) * 100),
       signal: a.price <= deal.sale ? "NEW LOW" : "STRONG",
-      link: null,
+      link: a.link || null,
       note: a.note,
     });
   }
@@ -42,7 +43,7 @@ export function buildComparison(deal) {
 export function bestSeenPrice(deal) {
   let best = { store: deal.store, price: deal.sale, linked: true };
   for (const a of deal.also || []) {
-    if (a.price < best.price) best = { store: a.store, price: a.price, linked: false };
+    if (a.price < best.price) best = { store: a.store, price: a.price, linked: !!a.link };
   }
   return best;
 }

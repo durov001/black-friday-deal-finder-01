@@ -35,8 +35,20 @@ function perLabel(deal) {
 }
 
 function signalBadge(deal) {
-  const cls = deal.signal === "NEW LOW" ? "sig-newlow" : "sig-strong";
+  const cls =
+    deal.signal === "NEW LOW" ? "sig-newlow" :
+    deal.signal === "STRONG" ? "sig-strong" :
+    deal.signal === "ROUTINE" ? "sig-routine" :
+    "sig-inflated";
   return '<span class="sig ' + cls + '">' + esc(deal.signal) + "</span>";
+}
+
+function totalSavings() {
+  return DEALS.reduce((sum, d) => sum + saveAmount(d), 0);
+}
+
+function fmtTotal(n) {
+  return "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
 function dealCard(deal) {
@@ -45,11 +57,10 @@ function dealCard(deal) {
     '<article class="card" data-id="' + deal.id + '">' +
     '<div class="card-top">' +
     '<span class="card-icon">' + categoryIcon(deal.cat) + "</span>" +
-    '<span class="card-cat">' + esc(deal.cat) + "</span>" +
+    '<span class="card-cat">' + esc(deal.cat) + " · " + esc(deal.store) + "</span>" +
     '<span class="pct-badge">−' + pct + "%</span>" +
     "</div>" +
     '<h3 class="card-name"><a href="#/deal/' + deal.id + '">' + esc(deal.name) + "</a></h3>" +
-    '<div class="card-store">' + esc(deal.store) + "</div>" +
     '<div class="card-price"><span class="sale">' + money(deal.sale) + perLabel(deal) + "</span>" +
     '<span class="usual"><s>' + money(deal.usual) + perLabel(deal) + "</s> · save " + money(saveAmount(deal)) + "</span></div>" +
     '<div class="card-signal">' + signalBadge(deal) + "</div>" +
@@ -64,13 +75,10 @@ function heroCard(deal) {
   return (
     '<article class="hero-card" data-id="' + deal.id + '">' +
     '<div class="hero-badge-row"><span class="pct-badge big">−' + pct + "%</span>" + signalBadge(deal) + "</div>" +
-    '<div class="hero-icon">' + categoryIcon(deal.cat) + "</div>" +
     '<h3 class="hero-name"><a href="#/deal/' + deal.id + '">' + esc(deal.name) + "</a></h3>" +
     '<div class="hero-store">' + esc(deal.store) + "</div>" +
     '<div class="hero-price"><span class="sale">' + money(deal.sale) + perLabel(deal) + "</span>" +
-    '<span class="usual"><s>' + money(deal.usual) + perLabel(deal) + "</s></span></div>" +
-    '<div class="hero-evidence">' + esc(deal.evidence) + "</div>" +
-    '<a class="card-link" href="' + esc(deal.link) + '" target="_blank" rel="noopener">View deal at ' + esc(deal.store) + " →</a>" +
+    '<span class="usual"><s>' + money(deal.usual) + perLabel(deal) + "</s> · save " + money(saveAmount(deal)) + "</span></div>" +
     "</article>"
   );
 }
@@ -129,7 +137,7 @@ function renderGrid() {
     '<header class="site-head">' +
     '<div class="brand"><span class="brand-mark">BF</span><div><h1>' + esc(META.name) + "</h1>" +
     '<p class="tagline">' + esc(META.tagline) + "</p></div></div>" +
-    '<div class="head-stats"><strong>' + DEALS.length + " deals</strong> · <strong>" + stores + " stores</strong> · checked " + esc(META.checked) + "</div>" +
+    '<div class="head-stats"><strong>' + DEALS.length + " deals</strong> · <strong>" + stores + " stores</strong> · <strong>" + fmtTotal(totalSavings()) + "</strong> saved · checked " + esc(META.checked) + "</div>" +
     "</header>" +
     filterBar(state) +
     heroHtml +
@@ -220,7 +228,7 @@ function renderDetail(id) {
   root.innerHTML =
     '<header class="site-head"><div class="brand"><span class="brand-mark">BF</span><div><h1>' + esc(META.name) + "</h1>" +
     '<p class="tagline">' + esc(META.tagline) + "</p></div></div>" +
-    '<div class="head-stats"><strong>' + DEALS.length + " deals</strong> · checked " + esc(META.checked) + "</div></header>" +
+    '<div class="head-stats"><strong>' + DEALS.length + " deals</strong> · <strong>" + fmtTotal(totalSavings()) + "</strong> saved · checked " + esc(META.checked) + "</div></header>" +
     '<p class="back"><a href="#/">← All deals</a></p>' +
     '<article class="detail">' +
     '<div class="detail-top"><span class="card-icon">' + categoryIcon(deal.cat) + "</span>" +

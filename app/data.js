@@ -1,7 +1,8 @@
 // BLACK FRIDAY CHECK — deal data.
 // Every deal below was found and checked by the maker in the session that
-// built this site, 27 Nov 2026 (WIB), and re-checked in the early hours of
-// 28 Nov 2026. Each row names the product, the store,
+// built this site, 27 Nov 2026 (WIB), re-checked in the early hours of
+// 28 Nov 2026, and re-checked again in the early hours of 29 Nov 2026.
+// Each row names the product, the store,
 // a link to the product page at that store, the sale price, the usual price,
 // when the price was checked and where it was read. The discount percent is
 // never stored here: signal.js computes it from sale and usual at render
@@ -11,10 +12,10 @@
 export const META = {
   name: "BLACK FRIDAY CHECK",
   tagline: "Every deal checked. Every price verified.",
-  checked: "28 Nov 2026, 00:29 WIB",
-  checkedShort: "28 Nov, 00:29 WIB",
+  checked: "29 Nov 2026, 02:30 WIB",
+  checkedShort: "29 Nov, 02:30 WIB",
   method:
-    "Prices read at each store's own product page, or in a deals source that names the store. Checked 28 Nov 2026, Western Indonesia Time.",
+    "Prices read at each store's own product page, or in a deals source that names the store. Checked 29 Nov 2026, Western Indonesia Time.",
 };
 
 export const DEALS = [
@@ -29,9 +30,9 @@ export const DEALS = [
     per: "each",
     signal: "NEW LOW",
     evidence:
-      "Lowest price seen for this model; Best Buy doorbuster, called the best deal seen for this model by DealNews. Re-checked 28 Nov: still $229.99 in Best Buy's Black Friday ad, valid thru 28 Nov.",
+      "Lowest price seen for this model; Best Buy doorbuster, called the best deal seen for this model by DealNews. Re-checked 28 Nov: still $229.99 in Best Buy's Black Friday ad, valid thru 28 Nov. Re-checked 29 Nov: still $229.99, doorbuster countdown ends ~13:18 WIB 29 Nov (Best Buy product page, crawled 28 Nov 17:42 UTC).",
     source: "Best Buy product page",
-    terms: "Doorbuster, ends 28 Nov.",
+    terms: "Doorbuster, ends 29 Nov.",
     also: [],
   },
   {
@@ -45,9 +46,9 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Half off a 2026 OLED panel; matches the lowest tracked price for this model. Re-checked 28 Nov: still $599.99 in Best Buy's Black Friday ad, valid thru 28 Nov.",
+      "Half off a 2026 OLED panel; matches the lowest tracked price for this model. Re-checked 28 Nov: still $599.99 in Best Buy's Black Friday ad, valid thru 28 Nov. Re-checked 29 Nov: still $599.99, doorbuster countdown ends ~13:22 WIB 29 Nov (Best Buy product page, crawled 28 Nov 17:42 UTC).",
     source: "Best Buy product page",
-    terms: "Doorbuster, ends 28 Nov.",
+    terms: "Doorbuster, ends 29 Nov.",
     also: [],
   },
   {
@@ -61,7 +62,7 @@ export const DEALS = [
     per: "each",
     signal: "NEW LOW",
     evidence:
-      "Price fell from $1,399.99 on 24 Nov to $1,349.99 on 25 Nov, and still $1,349.99 on 27 Nov (Slickdeals front page). Amazon's own struck price is $1,699.99 — not the $2,699.99 launch price, so the real cut is 21%, not 48%.",
+      "Price fell from $1,399.99 on 24 Nov to $1,349.99 on 25 Nov, and still $1,349.99 on 27 Nov (Slickdeals front page). Amazon's own struck price is $1,699.99 — not the $2,699.99 launch price, so the real cut is 21%, not 48%. Re-checked 29 Nov: still $1,349.99 at Amazon (PCGuide prices checked Sat morning 28 Nov; Slickdeals front page).",
     source: "Amazon product page, via Slickdeals front page",
     terms: "",
     also: [],
@@ -77,9 +78,9 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Top-voted deal on Slickdeals (+699 votes); $1,700 off list. Re-checked 28 Nov: still $799.99 in Best Buy's Black Friday ad, valid thru 28 Nov.",
+      "Top-voted deal on Slickdeals (+699 votes); $1,700 off list. Re-checked 28 Nov: still $799.99 in Best Buy's Black Friday ad, valid thru 28 Nov. Re-checked 29 Nov: still $799.99, doorbuster countdown ends ~13:26 WIB 29 Nov (Best Buy product page, crawled 28 Nov 17:42 UTC).",
     source: "Best Buy product page",
-    terms: "Doorbuster, ends 28 Nov.",
+    terms: "Doorbuster, ends 29 Nov.",
     also: [],
   },
   {
@@ -93,7 +94,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Confirmed at $1,397.99 on 27 Nov; over half off list.",
+      "Confirmed at $1,397.99 on 27 Nov; over half off list. Re-checked 29 Nov: $1,397.99, lowest ever (DealTeacher A+; Gizmodo: 75-inch going for $1,398).",
     source: "Amazon product page",
     terms: "",
     also: [],
@@ -103,13 +104,13 @@ export const DEALS = [
     name: 'Roku 65" Pro Series Smart TV (2026)',
     cat: "TV",
     store: "Amazon",
-    link: "https://www.amazon.com/dp/B0GVW1M8JF",
+    link: "https://www.amazon.com/dp/B0GVW1GGPN",
     sale: 799.99,
     usual: 1199.99,
     per: "each",
     signal: "STRONG",
     evidence:
-      "2026 model, $400 off; confirmed across Slickdeals and price trackers.",
+      "2026 model, $400 off; confirmed across Slickdeals and price trackers. Link corrected 29 Nov: the 65-inch ASIN is B0GVW1GGPN; the v1 link pointed at the 55-inch ASIN B0GVW1M8JF. Re-checked 29 Nov: $799.99 at Amazon (Slickdeals Nov 19).",
     source: "Amazon product page",
     terms: "",
     also: [],
@@ -125,9 +126,9 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Price dropped again to $84.98 on 26 Nov (was $89.99); in-store photos confirm the $84.98 shelf price. Re-checked 28 Nov: still $84.98 in Best Buy's Black Friday ad, valid thru 28 Nov.",
+      "Price dropped again to $84.98 on 26 Nov (was $89.99); in-store photos confirm the $84.98 shelf price. Re-checked 28 Nov: still $84.98 in Best Buy's Black Friday ad, valid thru 28 Nov. Re-checked 29 Nov: still $84.98, doorbuster countdown ends ~13:22 WIB 29 Nov (Best Buy product page, crawled 28 Nov 17:42 UTC).",
     source: "Best Buy product page",
-    terms: "Doorbuster, ends 28 Nov.",
+    terms: "Doorbuster, ends 29 Nov.",
     also: [],
   },
   {
@@ -141,7 +142,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "$300 off. Amazon also cut it to $999.99, confirmed 27 Nov in all four colors (MacRumors, AppleInsider, 9to5Mac). Honest note: a one-off $899.99 dip was seen in May, so this is not the all-time low.",
+      "$300 off. Amazon also cut it to $999.99, confirmed 27 Nov in all four colors (MacRumors, AppleInsider, 9to5Mac). Honest note: a one-off $899.99 dip was seen in May, so this is not the all-time low. Re-checked 29 Nov: $999 at Amazon and Best Buy (Cult of Mac, 9to5Mac, MacRumors). MacRumors 50-best clarifies the 13-inch 512GB is $999.99 (down from $1,299); 15-inch 16/512 $1,199; 15-inch 16/1TB $1,399.99.",
     source: "Best Buy product page; Slickdeals front page",
     terms: "",
     also: [
@@ -159,9 +160,9 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "$350 off a $799.99 comp value; 14-inch 2K OLED touchscreen, Intel Core 5 Series 3, 8GB / 256GB. Best Buy doorbuster, verified 27 Nov on Best Buy's own product page (DealNews, BusinessWire). Added in the 28 Nov re-check.",
+      "$350 off a $799.99 comp value; 14-inch 2K OLED touchscreen, Intel Core 5 Series 3, 8GB / 256GB. Best Buy doorbuster, verified 27 Nov on Best Buy's own product page (DealNews, BusinessWire). Added in the 28 Nov re-check. Re-checked 29 Nov: still $449.99, doorbuster countdown ends ~13:43 WIB 29 Nov (Best Buy product page, crawled 28 Nov 17:42 UTC).",
     source: "Best Buy product page",
-    terms: "Doorbuster, ends 28 Nov.",
+    terms: "Doorbuster, ends 29 Nov.",
     also: [],
   },
   {
@@ -175,10 +176,12 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Lowest since the June price rise. Launch price was $599 in March, raised to $699 in June — so $599.99 is $0.99 above launch, close but not below it. Re-checked 27 Nov: $599.99 at Amazon in all four colors (MacRumors, AppleInsider, 9to5Toys); 9to5Mac's 'from $649' was the B&H / earlier Amazon price, not the current 256GB price.",
+      "Lowest since the June price rise. Launch price was $599 in March, raised to $699 in June — so $599.99 is $0.99 above launch, close but not below it. Re-checked 27 Nov: $599.99 at Amazon in all four colors (MacRumors, AppleInsider, 9to5Toys); 9to5Mac's 'from $649' was the B&H / earlier Amazon price, not the current 256GB price. Re-checked 29 Nov: $599.99 for the 256GB model (MacRumors 50-best, crawled 28 Nov 17:45 UTC: 'starting at $599.99 for the 256GB MacBook Neo, down from $699.00… 512GB … $699.99'). The $699 usual is the 256GB list, not the 512GB — the earlier worry is resolved.",
     source: "Amazon product page",
     terms: "",
-    also: [],
+    also: [
+      { store: "B&H Photo", price: 649, link: "https://www.bhphotovideo.com/c/product/1956990-REG/apple_mhff4ll_a_13_macbook_neo_a18.html", note: "B&H sells the same 256GB model for $649 — $49.01 more than Amazon; see the B&H row." },
+    ],
   },
   {
     id: "airpods-pro-3",
@@ -191,11 +194,11 @@ export const DEALS = [
     per: "each",
     signal: "NEW LOW",
     evidence:
-      "All-time low; beats the $169 low from June. Sold out at $149 on 24 Nov, back in stock 25 Nov. Re-checked 27 Nov: still $149 at Walmart and Amazon, in stock (skimwire, MacRumors, macprices).",
+      "All-time low; beats the $169 low from June. Sold out at $149 on 24 Nov, back in stock 25 Nov. Re-checked 27 Nov: still $149 at Walmart and Amazon, in stock (skimwire, MacRumors, macprices). Re-checked 29 Nov: $149 at Amazon and Walmart (CNN, MacPrices, DealNews — all within the last hour); Best Buy and Target $150.",
     source: "Walmart product page; MacRumors, 9to5Mac",
     terms: "Check stock before checkout — it sold out once already.",
     also: [
-      { store: "Amazon", price: 149, note: "Same $149 all-time low, confirmed 27 Nov (MacRumors, macprices)." },
+      { store: "Amazon", price: 149, link: "https://www.amazon.com/dp/B0FQFB8FMG", note: "Same $149 all-time low, confirmed 27 Nov (MacRumors, macprices)." },
       { store: "Target", price: 149.99, note: "$149.99 in Target's weekly ad, 26 Nov (TheStreet, Slickdeals)." },
     ],
   },
@@ -210,10 +213,12 @@ export const DEALS = [
     per: "each",
     signal: "NEW LOW",
     evidence:
-      "Best price seen; $200 off. Matte White and White & Black at $99, other colors $149.95. Verified 27 Nov (DealNews, Slickdeals, PhoneArena); in stock at Walmart.com. Added in the 28 Nov re-check.",
+      "Best price seen; $200 off. Matte White and White & Black at $99, other colors $149.95. Verified 27 Nov (DealNews, Slickdeals, PhoneArena); in stock at Walmart.com. Added in the 28 Nov re-check. Re-checked 29 Nov: $99 at Walmart, ends 29 Nov (DealNews, verified 4 hrs ago).",
     source: "Walmart product page, via DealNews / Slickdeals",
     terms: "Black Friday Deal, ends 29 Nov.",
-    also: [],
+    also: [
+      { store: "Amazon", price: 139.95, note: "Amazon $139.95 (Product Bible) — Walmart is $40.95 cheaper." },
+    ],
   },
   {
     id: "sony-xm5",
@@ -226,9 +231,9 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Lowest ever; all 4 colors. Best Buy's own page lists $398 as the usual price. Re-checked 27 Nov: still $169.99, doorbuster ends 28 Nov (Best Buy product page, HotHardware, Digital Trends).",
+      "Lowest ever; all 4 colors. Best Buy's own page lists $398 as the usual price. Re-checked 27 Nov: still $169.99, doorbuster ends 28 Nov (Best Buy product page, HotHardware, Digital Trends). Re-checked 29 Nov: still $169.99, doorbuster countdown ends ~13:22 WIB 29 Nov (Best Buy product page, crawled 28 Nov 17:42 UTC).",
     source: "Best Buy product page",
-    terms: "Doorbuster, ends 28 Nov.",
+    terms: "Doorbuster, ends 29 Nov.",
     also: [],
   },
   {
@@ -242,7 +247,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "2026 refresh of the M4: Bluetooth 6.0, user-replaceable battery, 27h ANC. Lowest since launch; Best Buy lists it at $200.",
+      "2026 refresh of the M4: Bluetooth 6.0, user-replaceable battery, 27h ANC. Lowest since launch; Best Buy lists it at $200. Model confirmed real 29 Nov: Sony's second-generation XM4 (M4 2nd Gen), Bluetooth 6, 10-band EQ, 27h ANC, $299.99 launch (Engadget, Gizmodo). MacObserver 26 Nov: $198 on Amazon and Sony's own store. 9to5Google: $198, $100 off. The earlier worry (model might not exist) is resolved.",
     source: "Sony store product page",
     terms: "",
     also: [
@@ -260,7 +265,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Small percent, real deal: the first-ever hardware cut on Switch 2, and the bundle includes the game plus 3 months online. Re-checked 27 Nov: $499 at Walmart, Amazon, Best Buy and Target (CNN, NintendoWire, The Verge); sale runs 22 Nov–5 Dec.",
+      "Small percent, real deal: the first-ever hardware cut on Switch 2, and the bundle includes the game plus 3 months online. Re-checked 27 Nov: $499 at Walmart, Amazon, Best Buy and Target (CNN, NintendoWire, The Verge); sale runs 22 Nov–5 Dec. Re-checked 29 Nov: $499.99, in stock at Amazon, Best Buy, Target, Walmart (theshortcut checked 27 Nov 6:50pm ET; insider-gaming; tweaktown; nintendowire). Runs to Dec 5.",
     source: "Walmart product page",
     terms: "Promo through 5 Dec.",
     also: [
@@ -279,7 +284,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "The standard Black Friday controller price; $20 off list, confirmed on Best Buy's own page (comp. value $74.99).",
+      "The standard Black Friday controller price; $20 off list, confirmed on Best Buy's own page (comp. value $74.99). Re-checked 29 Nov: $54.99 at Amazon and Best Buy (honestedge checked 25 Nov; TechRadar, ScreenRant 28 Nov).",
     source: "Best Buy product page",
     terms: "",
     also: [],
@@ -295,7 +300,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Price history shows the drop on 19 Nov ($39.99 down to $19.99); the lowest tracked price for this edition.",
+      "Price history shows the drop on 19 Nov ($39.99 down to $19.99); the lowest tracked price for this edition. Re-checked 29 Nov: $19.99 (Slickdeals, happygamer, Beebom). Two tiny social posts claim $15 — unverified, not used.",
     source: "Amazon product page",
     terms: "",
     also: [],
@@ -311,7 +316,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Lowest ever; confirmed by Tom's Guide, CamelCamelCamel and DealNews.",
+      "Lowest ever; confirmed by Tom's Guide, CamelCamelCamel and DealNews. Re-checked 29 Nov: $39.99 (Digital Trends, Product Bible, techresearchonline — sale runs to 30 Nov). One source says $38.99 — $39.99 kept (majority).",
     source: "Amazon product page",
     terms: "Some listings show it as a Prime price; Ring says no Prime membership is needed.",
     also: [],
@@ -327,7 +332,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "All-time low; confirmed by DealNews.",
+      "All-time low; confirmed by DealNews. Re-checked 29 Nov: $24 (CNN 2 hrs ago; DealNews verified 3 hrs ago; clarkdeals).",
     source: "Amazon product page",
     terms: "Add-on camera — needs a Sync Module, sold separately.",
     also: [],
@@ -343,7 +348,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "Still $44.99 on Black Friday itself (27 Nov, AFTVnews, Slickdeals, Target) — the deeper $29.99–$39.99 cut did not happen; the cheaper Fire TV Stick 4K Plus is $29.99. Price has held since September.",
+      "Still $44.99 on Black Friday itself (27 Nov, AFTVnews, Slickdeals, Target) — the deeper $29.99–$39.99 cut did not happen; the cheaper Fire TV Stick 4K Plus is $29.99. Price has held since September. Re-checked 29 Nov: $44.99 (CordCuttersNews, Target JSON-LD). Note: a $84.99 list seen in some write-ups belongs to a newer 4K Max refresh; this ASIN (2nd-gen, B0BP9SNVH9) lists at $59.99.",
     source: "Amazon product page",
     terms: "",
     also: [],
@@ -359,7 +364,7 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "$250 off; Dyson's own store lists the same $599.99 for the Absolute with car kit.",
+      "$250 off; Dyson's own store lists the same $599.99 for the Absolute with car kit. Re-checked 29 Nov: $599.99 at Amazon (CNN 27 Nov: '$599 (4-attachment bundle) at Amazon'; technobezz 24 Nov). dyson.com Absolute+Car kit $599.99 ended 21 Nov — this row links Amazon.",
     source: "Amazon product page",
     terms: "",
     also: [],
@@ -375,9 +380,9 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "$300 off; Best Buy doorbuster. Re-checked 28 Nov: still $199.99 in Best Buy's Black Friday ad, valid thru 28 Nov.",
+      "$300 off; Best Buy doorbuster. Re-checked 28 Nov: still $199.99 in Best Buy's Black Friday ad, valid thru 28 Nov. Re-checked 29 Nov: still $199.99, doorbuster countdown ends ~13:22 WIB 29 Nov (Best Buy product page, crawled 28 Nov 17:42 UTC).",
     source: "Best Buy product page",
-    terms: "Doorbuster, ends 28 Nov.",
+    terms: "Doorbuster, ends 29 Nov.",
     also: [],
   },
   {
@@ -391,7 +396,7 @@ export const DEALS = [
     per: "each",
     signal: "NEW LOW",
     evidence:
-      "All-time low; Slickdeals daily deal (+535 votes).",
+      "All-time low; Slickdeals daily deal (+535 votes). Re-checked 29 Nov: $179 (MacRumors crawled <1 hr ago; AppleInsider 27 Nov; MacObserver 23 Nov). 44mm also $209 (all-time low) — separate row not added (no ASIN found).",
     source: "Amazon product page",
     terms: "",
     also: [],
@@ -407,9 +412,9 @@ export const DEALS = [
     per: "each",
     signal: "STRONG",
     evidence:
-      "$200 off; doorbuster, price verified 26–27 Nov.",
+      "$200 off; doorbuster, price verified 26–27 Nov. Re-checked 29 Nov: still $499.99, doorbuster countdown ends ~13:22 WIB 29 Nov (Best Buy product page, crawled 28 Nov 17:42 UTC).",
     source: "Best Buy product page",
-    terms: "Doorbuster, ends 28 Nov.",
+    terms: "Doorbuster, ends 29 Nov.",
     also: [],
   },
   {
@@ -423,7 +428,7 @@ export const DEALS = [
     per: "mo",
     signal: "NEW LOW",
     evidence:
-      "Top-voted streaming deal on Slickdeals (+1,217 votes); $8 a month off.",
+      "Top-voted streaming deal on Slickdeals (+1,217 votes); $8 a month off. Re-checked 29 Nov: $4.99/mo × 12 mo (MacRumors <1 hr ago; 9to5Mac; Slickdeals — through Nov 30).",
     source: "disneyplus.com",
     terms: "New and returning subscribers only; 12 months; ends 30 Nov; then $12.99/mo.",
     also: [],
@@ -439,7 +444,7 @@ export const DEALS = [
     per: "mo",
     signal: "STRONG",
     evidence:
-      "Top-voted (+571); half price for a year.",
+      "Top-voted (+571); half price for a year. Re-checked 29 Nov: $5.49/mo × 12 mo (MacRumors <1 hr ago; 9to5Mac; Slickdeals — through Nov 30).",
     source: "max.com",
     terms: "New and returning (expired or canceled) subscribers only; 12 months; ends 30 Nov; then $10.99/mo.",
     also: [],
@@ -455,7 +460,7 @@ export const DEALS = [
     per: "mo",
     signal: "STRONG",
     evidence:
-      "$8 a month off; confirmed by MacRumors and AppleInsider.",
+      "$8 a month off; confirmed by MacRumors and AppleInsider. Re-checked 29 Nov: $6.99/mo × 6 mo (AppleInsider, montgomerydailynews).",
     source: "tv.apple.com",
     terms: "New and qualified returning subscribers only; 6 months; ends 30 Nov, 8pm PT; then $14.99/mo.",
     also: [],
@@ -471,7 +476,7 @@ export const DEALS = [
     per: "mo",
     signal: "STRONG",
     evidence:
-      "$11 a month off; confirmed by DealNews and 9to5Mac.",
+      "$11 a month off; confirmed by DealNews and 9to5Mac. Re-checked 29 Nov: $2.99/mo × 2 mo (AppleInsider, DealNews — ends 30 Nov).",
     source: "paramountplus.com",
     terms: "New and returning subscribers only; 2 months; ends 30 Nov; then $13.99/mo.",
     also: [],
@@ -487,9 +492,384 @@ export const DEALS = [
     per: "mo",
     signal: "STRONG",
     evidence:
-      "$8 a month off, plus a $20 Audible credit; confirmed by MacRumors and 9to5Mac.",
+      "$8 a month off, plus a $20 Audible credit; confirmed by MacRumors and 9to5Mac. Re-checked 29 Nov: $0.99/mo × 3 mo + $20 credit (MacRumors <1 hr ago; upjourney 'Checked Nov. 28' — ends Dec 28).",
     source: "audible.com",
     terms: "New subscribers; 3 months + $20 credit; ends 28 Dec; then $8.99/mo.",
     also: [],
+  },
+  {
+    id: "sony-xm6",
+    name: "Sony WH-1000XM6 (Black)",
+    cat: "Audio",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0F3PQHWTZ",
+    sale: 348,
+    usual: 459.99,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $348, down from $459.99 ($112 off, all-time low). MacObserver 21 Nov, Product Bible 23 Nov, Mashable 26 Nov, MacRumors, PCWorld, Gizmodo. Standalone ASIN B0F3PQHWTZ verified (UPC 027242930698, model WH-1000XM6; bundle ASINs are different). Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0F3PQHWTZ); MacObserver, Product Bible, Mashable",
+    terms: "Black Friday Deal.",
+    also: [
+      { store: "Sony", price: 348, note: "Same $348 at Sony's own store." },
+      { store: "Best Buy", price: 348, note: "Same $348 at Best Buy (Olive Gray, SKU 6686350)." },
+    ],
+  },
+  {
+    id: "beats-360",
+    name: "Beats 360 (Black)",
+    cat: "Audio",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0HBZPBVQJ",
+    sale: 249,
+    usual: 349.99,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $249, down from $349.99 ($100 off, all-time low, first big cut since the September launch). MacRumors, 9to5Mac, Gizmodo, CNN, Kotaku ('Price as of Nov 28'). ASIN B0HBZPBVQJ, model MJE14LL/A. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0HBZPBVQJ); MacRumors, 9to5Mac, Gizmodo",
+    terms: "Black Friday Deal.",
+    also: [
+      { store: "Best Buy", price: 250, note: "Best Buy $250 (Sky color)." },
+    ],
+  },
+  {
+    id: "airpods-max-2",
+    name: "Apple AirPods Max 2",
+    cat: "Audio",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0GSRYXZM5",
+    sale: 419,
+    usual: 549,
+    per: "each",
+    signal: "STRONG",
+    evidence:
+      "Amazon $419, down from $549 ($130 off, second-best price ever, within $20 of the lowest). MacObserver 21 Nov, 9to5Mac, MacRumors, CNN, Gizmodo. ASIN B0GSRYXZM5. All five colors $419 except Purple. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0GSRYXZM5); MacObserver, 9to5Mac, MacRumors",
+    terms: "Black Friday Deal.",
+    also: [],
+  },
+  {
+    id: "airtag-2",
+    name: "Apple AirTag (2nd Gen)",
+    cat: "Audio",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0GJTFXNRX",
+    sale: 18,
+    usual: 29,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $18, down from $29 (38% off, all-time low). CNN, Macworld, Men's Journal, DealNews ('Verified 9 mins ago'), The Points Guy. ASIN B0GJTFXNRX. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0GJTFXNRX); CNN, Macworld, DealNews",
+    terms: "Black Friday Deal.",
+    also: [
+      { store: "Best Buy", price: 18, note: "Same $18 at Best Buy." },
+    ],
+  },
+  {
+    id: "airpods-4",
+    name: "Apple AirPods 4",
+    cat: "Audio",
+    store: "Walmart",
+    link: "https://www.walmart.com/ip/Apple-AirPods-4/11381374703",
+    sale: 89,
+    usual: 129.99,
+    per: "each",
+    signal: "STRONG",
+    evidence:
+      "Walmart $89, down from $129.99 ($41 off, near-lowest). CNN (<1 hr ago), PopSci, MacPrices, in-store photo 27 Nov. Walmart Black Friday Round 2 runs 29 Nov–1 Dec. Checked 29 Nov.",
+    source: "Walmart product page; CNN, PopSci, MacPrices",
+    terms: "Black Friday Round 2, 29 Nov–1 Dec.",
+    also: [],
+  },
+  {
+    id: "jbl-tour-one-m3",
+    name: "JBL Tour One M3",
+    cat: "Audio",
+    store: "Best Buy",
+    link: "https://www.bestbuy.com/product/tour-one-m3-wireless-over-the-ear-noise-cancelling-headphones-with-jbl-smart-2025-black/J7LXFW39SX",
+    sale: 149.95,
+    usual: 449.95,
+    per: "each",
+    signal: "STRONG",
+    evidence:
+      "Best Buy $149.95, down from $449.95 ($300 off, 67%). Best Buy product page (SKU 6623867), sammyguru checked 26 Nov, Product Bible. Graded STRONG, not NEW LOW: 67% off is huge but no source explicitly calls it the lowest ever. Page banner says sale 'Ends Nov. 28' (US date) — the countdown ends ~01:22 EST 29 Nov, i.e. ~13:22 WIB 29 Nov, so the deal is live at this check. Checked 29 Nov.",
+    source: "Best Buy product page (SKU 6623867); sammyguru, Product Bible",
+    terms: "Black Friday Deal, ends 29 Nov.",
+    also: [],
+  },
+  {
+    id: "bose-ultra-2nd-gen",
+    name: "Bose QuietComfort Ultra Headphones (2nd Gen)",
+    cat: "Audio",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0FDKR293G",
+    sale: 369,
+    usual: 449,
+    per: "each",
+    signal: "ROUTINE",
+    evidence:
+      "Amazon $369, down from $449 (18% off). Best Buy and bose.com also $369. HotHardware, Product Bible 23 Nov, MacRumors. Product Bible calls it 'modest' — graded ROUTINE: a real cut, but small. Price note: one source (Nov 14) had Amazon at $339; Product Bible (Nov 23) and the Best Buy page (~27 Nov) say $369 — the price rose; $369 used. ASIN B0FDKR293G (Black, model 890101-0100). bose.com sale prices hold to 3 Jan 2027. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0FDKR293G); HotHardware, Product Bible, MacRumors",
+    terms: "Black Friday Deal.",
+    also: [
+      { store: "Best Buy", price: 369, link: "https://www.bestbuy.com/product/bose-quietcomfort-ultra-headphones-2nd-gen-wireless-noise-cancelling-over-ear-headphones/6642772", note: "Same $369 at Best Buy (White)." },
+      { store: "Bose", price: 369, note: "Same $369 at bose.com; sale holds to 3 Jan 2027." },
+    ],
+  },
+  {
+    id: "wf-1000xm6",
+    name: "Sony WF-1000XM6",
+    cat: "Audio",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0G6HLWS6Q",
+    sale: 248,
+    usual: 329.99,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $248, down from $329.99 (record-low). Product Bible 23 Nov, MacObserver 23 Nov, the-gadgeteer 24 Nov, notebookcheck Keepa ('lowest price ever'), lavx ('record-low $248'). ASIN B0G6HLWS6Q, model WF1000XM6B.UC (UPC 027242933460). Bundle ASIN B0GQ78VYD7 is a different listing — not used. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0G6HLWS6Q); Product Bible, MacObserver, notebookcheck",
+    terms: "Black Friday Deal.",
+    also: [],
+  },
+  {
+    id: "beats-studio-buds-plus",
+    name: "Beats Studio Buds+ (Transparent)",
+    cat: "Audio",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0BZK2Z2TC",
+    sale: 89.95,
+    usual: 169.95,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $89.95, down from $169.95 (ties the cheapest-ever Amazon price, set July 8 2025 — techtimes). Product Bible 23 Nov, MacObserver 21 Nov, Android Authority 25 Nov, PCGuide 27 Nov ('lowest ever'). ASIN B0BZK2Z2TC, model MQLK3LL/A. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0BZK2Z2TC); Product Bible, MacObserver, PCGuide",
+    terms: "Black Friday Deal.",
+    also: [],
+  },
+  {
+    id: "vizio-sv510x",
+    name: "VIZIO 5.1 Soundbar w/ Dolby Atmos (SV510XW-09)",
+    cat: "Audio",
+    store: "Walmart",
+    link: "https://www.walmart.com/ip/VIZIO-5-1-Soundbar-w-Dolby-Atmos-Wireless-Surround-Speakers-Compact-Subwoofer-QuickFit-Compatible-NEW-SV510XW-0906/7763467944",
+    sale: 99,
+    usual: 198,
+    per: "each",
+    signal: "STRONG",
+    evidence:
+      "Walmart $99, down from $198 (50% off). TheStreet 23 Nov, DealNews ('Verified 4 hrs ago'), Slickdeals, DealCatcher ('Expires Dec 3, 2026'), in-store photo 27 Nov. Model SV510XW-09. Stock note: one Walmart crawl (1 day ago) said OutOfStock for a location, but DealNews verified 4 hrs ago InStock and Slickdeals 17 hrs ago live — stock may vary by location. Checked 29 Nov.",
+    source: "Walmart product page; TheStreet, DealNews, Slickdeals",
+    terms: "Black Friday Deal, ends 3 Dec.",
+    also: [],
+  },
+  {
+    id: "tcl-65-qm8l",
+    name: 'TCL 65" QM8L QLED TV',
+    cat: "TV",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0GPSYT2KN",
+    sale: 997.99,
+    usual: 2499.99,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $997.99, down from $2,499.99 (60% off, $1,502 saved). PCGuide Nov 27 ('prices correct as of November 27th, 2026 (Black Friday evening)'), saneprice updated Nov 28 ('$997.99 as of Nov 28, 3:28 AM PST', InStock, sold by Amazon.com), DealsSpy Nov 28 6:27 AM ET ('Last checked, Nov 28, 2026, Status, Live'), Gizmodo Nov 24. ASIN B0GPSYT2KN (DealsSpy: 'Model / SKU B0GPSYT2KN'). PCGuide: 'hit its lowest price ever on Amazon' (at $1,197.99 in Oct; $997.99 is lower still). Note: PCGuide said the deal was 'only scheduled to run until November 27' but SanePrice (28 Nov 03:28 PST) and DealsSpy (28 Nov 06:27 ET) both show $997.99 live on 28 Nov. DealRadar's $1,078 (crawled <1 hr ago) is an outlier vs three sources at $997.99 — $997.99 used. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0GPSYT2KN); PCGuide, SanePrice, DealsSpy",
+    terms: "Black Friday Deal.",
+    also: [
+      { store: "Best Buy", price: 999.99, note: "Best Buy $999.99 (Slickdeals Nov 9)." },
+    ],
+  },
+  {
+    id: "roku-55-oled",
+    name: 'Roku 55" Pro Series OLED TV',
+    cat: "TV",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0GVW1M8JF",
+    sale: 699.99,
+    usual: 999.99,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $699.99, down from $999.99 (30% off, lowest price ever on Amazon). PCGuide Nov 27 ('lowest price ever on Amazon, 30% Black Friday discount'), Slickdeals Nov 19, digitalcitizen Oct 5. ASIN B0GVW1M8JF. Prime note: digitalcitizen (Oct 5) says '$699.99 for Prime members, $999.99 otherwise' — non-Prime buyers see $999.99. Flagged as Prime-gated. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0GVW1M8JF); PCGuide, Slickdeals",
+    terms: "Black Friday Deal (Prime members).",
+    also: [],
+  },
+  {
+    id: "hisense-75-u7",
+    name: 'Hisense 75" U7 QLED TV',
+    cat: "TV",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0GR9NR9XV",
+    sale: 997.99,
+    usual: 1999.99,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $997.99, down from $1,999.99 (50% off, $1,002 saved). saneprice updated Nov 27 ('$997.99 as of Nov 27, 9:22 PM PST', InStock, sold by Amazon.com); PCGuide ('back down to its best price ever on the site, coming in at $997.99', 'Prices correct as of November 27th, 2026'). ASIN B0GR9NR9XV, model 75U7SG (2026 NEW, Google TV). Note: the 2025 model 75U75QG (B0F1DSS7XV) is a different/older model — not used; the Fire TV variant 75U7SF (B0GJ1958F8) is $999.99 — a different model. digitalcitizen's $1,297.99 was ~Nov 2 (before the Black Friday drop). Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0GR9NR9XV); SanePrice, PCGuide",
+    terms: "Black Friday Deal.",
+    also: [],
+  },
+  {
+    id: "fire-tv-stick-4k-plus",
+    name: "Amazon Fire TV Stick 4K Plus",
+    cat: "Smart Home",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0F7Z4QZTT",
+    sale: 29.99,
+    usual: 69.99,
+    per: "each",
+    signal: "STRONG",
+    evidence:
+      "Amazon $29.99, down from $69.99 (57% off, lowest in 90 days). MacObserver 26 Nov, PopSci, Digital Trends, Android Authority, PCGuide ('prices correct as of Nov 27'). ASIN B0F7Z4QZTT (model B0F7Z4QZTT). Graded STRONG, not NEW LOW: lowest in 90 days, not 'lowest ever'. An earlier $39.99 price came with a month of Xbox Game Pass; that bundle is not claimed at $29.99. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0F7Z4QZTT); MacObserver, PopSci, PCGuide",
+    terms: "Black Friday Deal.",
+    also: [
+      { store: "Best Buy", price: 29.99, link: "https://www.bestbuy.com/product/amazon-fire-tv-stick-4k-plus-1st-gen-ai-powered-fire-tv-search-wi-fi-6-streaming-device-8gb-free-live-tv-black/J39TLS6QVZ/sku/6644638", note: "Same $29.99 at Best Buy, sold by Best Buy, In Stock." },
+      { store: "Target", price: 29.99, note: "Same $29.99 at Target (JSON-LD)." },
+    ],
+  },
+  {
+    id: "ring-floodlight-2k",
+    name: "Ring Wired Floodlight Cam 2K",
+    cat: "Smart Home",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0FWDS4W4V",
+    sale: 99.99,
+    usual: 199.99,
+    per: "each",
+    signal: "STRONG",
+    evidence:
+      "Amazon $99.99, down from $199.99 (50% off, matching its all-time low). PCWorld ('matching its all-time lowest price'), stackthedeal, dealsfinders, DealNews ('matching its all-time low and sitting below its 90-day average of $165'). ASIN B0FWDS4W4V (DealNews title: 'Ring Wired Floodlight Cam 2K: $100 - B0FWDS4W4V'). The 3-pack (B0GX2LK7HS) is a different listing — not used. cwibc says '$98' (Gizmodo) — $99.99 used (PCWorld, stackthedeal, dealsfinders agree). Graded STRONG: matches the all-time low, does not beat it. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0FWDS4W4V); PCWorld, DealNews, stackthedeal",
+    terms: "Black Friday Deal.",
+    also: [],
+  },
+  {
+    id: "blink-wired-doorbell-2k",
+    name: "Blink Wired Doorbell 2K+",
+    cat: "Smart Home",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0G62DRCJF",
+    sale: 21.99,
+    usual: 49.99,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $21.99, down from $49.99 (56% off, lowest ever). DealNews ('Verified 58 mins ago' and 'Verified 24 mins ago': 'the Blink Wired Doorbell 2K+ is $22'), dansdeals (crawled <1 hr ago: '$21.99, was $49.99, lowest price ever from Amazon'), sammyguru checked Nov 24: $21.99, Product Bible ('Lowest ever'). ASIN B0G62DRCJF. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0G62DRCJF); DealNews, dansdeals, Product Bible",
+    terms: "Black Friday Deal.",
+    also: [],
+  },
+  {
+    id: "samsung-9100-pro-2tb",
+    name: "Samsung 9100 PRO 2TB SSD",
+    cat: "Storage",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0DX2DPJZ5",
+    sale: 349.99,
+    usual: 679.97,
+    per: "each",
+    signal: "STRONG",
+    evidence:
+      "Amazon $349.99, down from $679.97 (49% off, $329.98 saved). PCGuide ('prices correct as of Nov 27'), WCCFTech, Technetbook, Gizmodo ('lowest this specific drive has sold for on Amazon'). ASIN B0DX2DPJZ5, model MZ-VAP2T0B/AM, sold by Amazon, deal listed until end of 30 Nov PT. Honest note: $349.99 is $50 above the $299.99 launch MSRP (Mar 2025, Samsung newsroom via digitalcitizen) — the NAND surge pushed the maker's price to $679.99. This is the lowest the drive has sold for on Amazon and 49% below what buyers pay today, but it is not below launch. Graded STRONG on the current street price. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0DX2DPJZ5); PCGuide, Gizmodo, Technetbook",
+    terms: "Black Friday Deal, ends 30 Nov.",
+    also: [
+      { store: "B&H Photo", price: 349.99, link: "https://www.bhphotovideo.com/c/product/1878199-REG/samsung_mz_vap2t0b_am_2tb_9100_pro_pcie.html", note: "Same $349.99 at B&H Photo (Holiday Savings $330)." },
+    ],
+  },
+  {
+    id: "mac-mini-m6-24gb",
+    name: "Apple Mac Mini M6 24GB/512GB",
+    cat: "Desktop",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0HGGHNG94",
+    sale: 1199,
+    usual: 1299,
+    per: "each",
+    signal: "ROUTINE",
+    evidence:
+      "Amazon $1,199, down from $1,299 ($100 off, 8%). MacObserver Nov 25 ($1,199, Amazon.com sells and ships, in stock), Product Bible Nov 22 ($1,199). MacRumors 50-best (crawled 28 Nov 17:45 UTC): '$119–$150 markdowns… every M6 model'. The 24GB/512GB ASIN is B0HGGHNG94 (Slickdeals); the base 16GB/256GB ASIN was not found, so this row uses the 24GB model. The $1,149.99 figure was Oct 28 (older) — $1,199 is the current price. Graded ROUTINE: a real cut, but small. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0HGGHNG94); MacObserver, Product Bible, MacRumors",
+    terms: "Black Friday Deal.",
+    also: [],
+  },
+  {
+    id: "macbook-air-m5-15-1tb",
+    name: 'Apple MacBook Air M5 15-inch 16GB/1TB',
+    cat: "Laptop",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0GR1FC74S",
+    sale: 1399.99,
+    usual: 1799,
+    per: "each",
+    signal: "STRONG",
+    evidence:
+      "Amazon $1,399.99, down from $1,799 ($399.01 off, 22%). MacRumors 50-best (crawled 28 Nov 17:45 UTC): 15-inch 16/1TB $1,399.99 (down from $1,799); 15-inch 16/512 $1,199; 13-inch 512GB $999.99. ASIN B0GR1FC74S (MDVT4LL/A, Sky Blue; Pickoryx: 'Price checked Nov 28, 2026, 7:13 AM PST', $1,499, list $1,799, In stock). Price note: Pickoryx had $1,499 at 15:13 UTC, MacRumors had $1,399.99 at 17:45 UTC — the price fell during the day; $1,399.99 is the latest figure and understating is safer than overstating. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0GR1FC74S); MacRumors, Pickoryx",
+    terms: "Black Friday Deal.",
+    also: [],
+  },
+  {
+    id: "macbook-neo-bh",
+    name: "Apple MacBook Neo 256GB (A18 Pro, 8GB)",
+    cat: "Laptop",
+    store: "B&H Photo",
+    link: "https://www.bhphotovideo.com/c/product/1956990-REG/apple_mhff4ll_a_13_macbook_neo_a18.html",
+    sale: 649,
+    usual: 699,
+    per: "each",
+    signal: "INFLATED",
+    evidence:
+      "B&H Photo $649, down from $699 ($50 off). B&H product page (crawled 1 day ago): 'Top Gift, In Stock, $649.00, ~~$699.00~~, Black Friday Savings $50.00, Limited supply at this price'. Graded INFLATED: B&H's $649 is $49.01 MORE than Amazon's $599.99 for the same 256GB model, and $50 above the $599 launch price (Mar 2026). The sale is real, but a buyer pays more here than at Amazon. See the Amazon row for the same model at $599.99. Checked 29 Nov.",
+    source: "B&H Photo product page; MacRumors (Amazon $599.99)",
+    terms: "Black Friday Savings, limited supply at this price.",
+    also: [
+      { store: "Amazon", price: 599.99, link: "https://www.amazon.com/dp/B0GR6BVYS5", note: "Same 256GB model at Amazon for $599.99 — $49.01 cheaper." },
+    ],
+  },
+  {
+    id: "apple-watch-series-12-42",
+    name: "Apple Watch Series 12 42mm GPS",
+    cat: "Wearables",
+    store: "Walmart",
+    link: "https://www.walmart.com/ip/Apple-Watch-Series-12-GPS-42mm-Space-Gray-Aluminum-Case-with-Navy-Blue-Sport-Band-S-M/20961319571",
+    sale: 299,
+    usual: 399,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Walmart $299, down from $399 ($100 off, all-time low). MacPrices 27 Nov, CNN, Skimwire re-checked 27 Nov 11:29 MT on walmart.com, DealNews (ends 29 Nov). Checked 29 Nov.",
+    source: "Walmart product page; MacPrices, CNN, DealNews",
+    terms: "Black Friday Deal, ends 29 Nov.",
+    also: [
+      { store: "Amazon", price: 329, note: "Amazon has the 42mm at $329 — Walmart is $30 cheaper." },
+    ],
+  },
+  {
+    id: "dyson-v9-motorbar",
+    name: "Dyson V9 Motorbar",
+    cat: "Vacuum",
+    store: "Amazon",
+    link: "https://www.amazon.com/dp/B0FCVM3PZN",
+    sale: 269.99,
+    usual: 599.99,
+    per: "each",
+    signal: "NEW LOW",
+    evidence:
+      "Amazon $269.99, down from $599.99 (55% off, $330 saved, matches the all-time low). Slickdeals Nov 12 ('$269.99'), the-gadgeteer ('$269.98 at Amazon right now, $330 off the $599.99 list, 55% down'; 'Dyson's own store runs the same sale at $269.99 today'), hmjournal ('$269.99, down from $599.99'), robinspost ('matches its Amazon all-time low of $270'). ASIN B0FCVM3PZN (Amazon product page, model V9, UPC 885609039756 — confirmed 3 times). Note: Slickdeals listed a conflicting ASIN B0HGNPTSMT — the product-page ASIN is used. $269.99 used (majority figure; the-gadgeteer's $269.98 is a 1-cent variant). This row was dropped in v1 for an unstable price; the price has now held at $269.99 across four sources. Checked 29 Nov.",
+    source: "Amazon product page (ASIN B0FCVM3PZN); Slickdeals, the-gadgeteer, hmjournal",
+    terms: "Black Friday Deal.",
+    also: [
+      { store: "Dyson", price: 269.99, note: "Same $269.99 at Dyson's own store (the-gadgeteer)." },
+    ],
   },
 ];

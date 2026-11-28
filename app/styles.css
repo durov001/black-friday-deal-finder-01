@@ -38,7 +38,7 @@ a { color: var(--link); }
   gap: 12px;
   align-items: center;
   justify-content: space-between;
-  padding: 20px 0 12px;
+  padding: 10px 0 8px;
   border-bottom: 3px solid var(--gold);
 }
 .brand { display: flex; gap: 12px; align-items: center; }
@@ -46,34 +46,34 @@ a { color: var(--link); }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 46px;
-  height: 46px;
+  width: 40px;
+  height: 40px;
   background: var(--gold);
   color: var(--gold-ink);
   font-weight: 800;
-  font-size: 20px;
+  font-size: 18px;
   border-radius: 8px;
 }
-.site-head h1 { margin: 0; font-size: 26px; letter-spacing: 0.5px; }
+.site-head h1 { margin: 0; font-size: 22px; letter-spacing: 0.5px; }
 .tagline { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
 .head-stats { color: var(--muted); font-size: 13px; text-align: right; }
 .head-stats strong { color: var(--text); }
 
 /* Filter bar */
-.filters { padding: 14px 0 4px; }
+.filters { padding: 8px 0 4px; }
 .filters input[type="search"] {
   width: 100%;
-  padding: 11px 14px;
-  font-size: 16px;
+  padding: 8px 12px;
+  font-size: 15px;
   color: var(--text);
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 8px;
 }
 .filters input[type="search"]:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
 .chip {
-  padding: 6px 12px;
+  padding: 5px 10px;
   background: var(--panel);
   color: var(--text);
   border: 1px solid var(--line);
@@ -93,71 +93,71 @@ a { color: var(--link); }
   font-size: 14px;
 }
 
-/* Hero row: the three strongest new lows */
-.hero { margin: 8px 0 4px; }
-.hero h2, .related h3, .how h2 { font-size: 17px; margin: 14px 0 10px; }
-.hero-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+/* Hero row: the three strongest new lows, compact so the cover shows the grid too */
+.hero { margin: 6px 0 2px; }
+.hero h2, .related h3, .how h2 { font-size: 15px; margin: 8px 0 6px; }
+.hero-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .hero-card {
   background: var(--panel2);
   border: 1px solid var(--gold);
   border-radius: 10px;
-  padding: 14px;
+  padding: 8px 10px;
 }
 .hero-badge-row { display: flex; gap: 8px; align-items: center; }
-.hero-icon { margin: 8px 0 2px; }
-.hero-name { font-size: 16px; margin: 4px 0; }
+.hero-name { font-size: 13px; margin: 4px 0 2px; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .hero-name a { color: var(--text); text-decoration: none; }
 .hero-name a:hover { text-decoration: underline; }
-.hero-store { color: var(--muted); font-size: 13px; }
-.hero-price { margin: 8px 0 4px; }
-.hero-price .sale, .detail-price .sale { font-size: 26px; font-weight: 800; color: var(--gold); }
-.hero-evidence { color: var(--muted); font-size: 13px; margin: 6px 0 10px; }
+.hero-store { color: var(--muted); font-size: 11px; }
+.hero-price { margin: 4px 0 0; }
+.hero-price .sale, .detail-price .sale { font-size: 18px; font-weight: 800; color: var(--gold); }
+.hero-price .usual { color: var(--muted); font-size: 11px; }
 
-/* Deal grid */
-.count { color: var(--muted); font-size: 13px; margin: 12px 0 8px; }
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+/* Deal grid: 4 columns, compact cards, so the cover shows the hero row
+   plus two full grid rows (8 deals) in one 1280x720 viewport, no card cut. */
+.count { color: var(--muted); font-size: 13px; margin: 6px 0 4px; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
 .card {
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 10px;
-  padding: 14px;
+  padding: 6px 10px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 2px;
 }
-.card-top { display: flex; align-items: center; gap: 8px; }
-.card-icon svg { width: 30px; height: 30px; }
-.card-cat { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.6px; }
+.card-top { display: flex; align-items: center; gap: 4px; }
+.card-icon svg { width: 20px; height: 20px; }
+.card-cat { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: 0.6px; }
 .pct-badge {
   margin-left: auto;
   background: var(--red);
   color: #fff;
   font-weight: 800;
-  font-size: 13px;
-  padding: 3px 8px;
+  font-size: 11px;
+  padding: 2px 6px;
   border-radius: 6px;
   white-space: nowrap;
 }
-.pct-badge.big { font-size: 15px; padding: 4px 10px; }
-.card-name { font-size: 15px; margin: 0; line-height: 1.3; }
+.pct-badge.big { font-size: 12px; padding: 2px 7px; }
+.card-name { font-size: 13px; margin: 0; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .card-name a { color: var(--text); text-decoration: none; }
 .card-name a:hover { text-decoration: underline; }
-.card-store { color: var(--muted); font-size: 13px; }
-.card-price .sale { font-size: 22px; font-weight: 800; color: var(--gold); margin-right: 8px; }
-.card-price .usual { color: var(--muted); font-size: 13px; }
+.card-store { color: var(--muted); font-size: 11px; }
+.card-price .sale { font-size: 16px; font-weight: 800; color: var(--gold); margin-right: 6px; }
+.card-price .usual { color: var(--muted); font-size: 11px; }
 .sig {
   display: inline-block;
-  font-size: 12px;
+  font-size: 10px;
   font-weight: 700;
-  padding: 3px 8px;
+  padding: 2px 6px;
   border-radius: 999px;
 }
 .sig-newlow { background: var(--gold); color: var(--gold-ink); }
 .sig-strong { background: #12351f; color: var(--green); border: 1px solid var(--green); }
 .sig-routine { background: var(--panel2); color: var(--muted); border: 1px solid var(--line); }
 .sig-inflated { background: transparent; color: var(--red); border: 1px solid var(--red); }
-.card-checked { color: var(--muted); font-size: 12px; }
-.card-link { font-weight: 700; font-size: 14px; margin-top: auto; }
+.card-checked { color: var(--muted); font-size: 11px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.card-link { font-weight: 700; font-size: 11px; margin-top: auto; }
 .empty { color: var(--muted); padding: 24px 0; }
 
 /* Detail page */
@@ -210,4 +210,12 @@ a { color: var(--link); }
   .grid { grid-template-columns: 1fr; }
   .site-head h1 { font-size: 21px; }
   .compare { display: block; overflow-x: auto; }
+  .chip { padding: 4px 8px; font-size: 12px; }
+  .filter-row { gap: 8px; }
+  .filter-row label { font-size: 12px; }
+  .filter-row select { font-size: 12px; padding: 5px 6px; }
+  .hero-card { padding: 6px 8px; }
+  .hero-name { font-size: 12px; }
+  .hero-price .sale { font-size: 16px; }
+  .hero-price .usual { font-size: 10px; }
 }

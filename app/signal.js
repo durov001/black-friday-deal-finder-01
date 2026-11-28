@@ -7,8 +7,9 @@
 //   ROUTINE  — a small or long-running cut; still a deal, just an ordinary one.
 //   INFLATED — the sale price is above the usual price a buyer could already
 //              get elsewhere; shown so shoppers can see the check is honest.
-// This build's 27 deals are all NEW LOW or STRONG; ROUTINE and INFLATED
-// exist in the code so a weaker deal is labelled, never hidden.
+// This build's 51 deals are 17 NEW LOW, 31 STRONG, 2 ROUTINE and
+// 1 INFLATED; ROUTINE and INFLATED exist in the code so a weaker deal
+// is labelled, never hidden.
 
 export const SIGNAL_ORDER = { "NEW LOW": 0, STRONG: 1, ROUTINE: 2, INFLATED: 3 };
 
